@@ -1,4 +1,4 @@
-**Want a basic overview?** Read the [`README.md`](https://github.com/willtheorangeguy/deedown#readme). 
+**Want a basic overview?** Read the [`README`](https://github.com/willtheorangeguy/deedown#readme). 
 
 **Want to download the project?** Head to the [Releases](https://gitlab.com/willtheorangeguy/deedown/-/releases) page. 
 
